@@ -1,4 +1,4 @@
-"""
+
 # learing to convert the data into visulization chart graph manula
 
 import matplotlib.pyplot as plt 
@@ -12,12 +12,12 @@ plt.title("Student Marks")
 plt.xlabel("Student Names")
 plt.ylabel("Marks")
 plt.show()
-"""
+
 
 # importing from the data csv file  pandas and matplotlib
 import pandas as pd
 import matplotlib.pyplot as plt
-"""
+
 df = pd.read_csv("DataStudent .csv")
 # it's a simple bar chart 
 print(df.head())
@@ -78,8 +78,7 @@ plt.title("Student Pass and Fail Percentage")
 
 plt.show()
 
-"""
-
+# simple histrogaph chart
 import pandas as pd
 import matplotlib.pyplot as plt
 
